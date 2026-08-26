@@ -117,12 +117,29 @@
 
 @media (max-width: 600px) {
   .hero-section {
-    padding-top: 96px;
+    padding-top: 0;
+    min-height: 100vh;
   }
 
   #hero {
-    min-height: auto;
-    padding: 104px 5% 86px;
+    min-height: 100vh;
+    height: 100vh;
+    padding: 104px 5% 56px;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  .hero-container {
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-text {
+    width: 100%;
+    min-height: 100%;
+    justify-content: center;
   }
 
   .hero-buttons {

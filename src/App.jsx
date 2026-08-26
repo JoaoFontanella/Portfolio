@@ -6,6 +6,7 @@ import Navbar from "./components/Navbar";
 import Scroll from "./components/Scroll";
 import Experiencia from "./pages/Experiencia";
 import Footer from "./components/Footer";
+import TechBackground from "./components/TechBackground";
 import { LocaleProvider } from "./contexts/LocaleContext";
 
 const THEME_KEY = "portfolio-theme";
@@ -38,6 +39,7 @@ function AppShell() {
 
   return (
     <>
+      <TechBackground />
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
       <Scroll/>
       <main className="app-shell">
