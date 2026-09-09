@@ -8,47 +8,47 @@ import { useLocale } from "../contexts/LocaleContext";
 const skills = [
   {
     name: "React",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg",
+    icon: "/icons/React-Dark.svg",
   },
   {
     name: "JavaScript",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg",
+    icon: "/icons/JavaScript.svg",
   },
   {
     name: "HTML",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg",
+    icon: "/icons/HTML.svg",
   },
   {
     name: "CSS",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg",
+    icon: "/icons/CSS.svg",
   },
   {
     name: "NodeJS",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg",
+    icon: "/icons/NodeJS-Dark.svg",
   },
   {
     name: "Python",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg",
+    icon: "/icons/Python-Dark.svg",
   },
   {
     name: "PostgreSQL",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg",
+    icon: "/icons/PostgreSQL-Dark.svg",
   },
   {
     name: "MySQL",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg",
+    icon: "/icons/MySQL-Dark.svg",
   },
   {
     name: "Docker",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg",
+    icon: "/icons/Docker.svg",
   },
   {
     name: "Git",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg",
+    icon: "/icons/Git.svg",
   },
   {
     name: "Github",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg",
+    icon: "/icons/Github-Dark.svg",
   },
   {
     name: "N8N",

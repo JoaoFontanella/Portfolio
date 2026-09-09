@@ -19,6 +19,7 @@ import {
   LinuxIcon,
   HostingerIcon,
   CloudflareIcon,
+  OracleIcon,
 } from "./icons";
 import { getLocaleContent } from "../content/portfolioContent";
 import { useLocale } from "../contexts/LocaleContext";
@@ -53,6 +54,8 @@ function renderTechIcon(techName) {
       return <HostingerIcon key={techName} />;
     case "Cloudflare":
       return <CloudflareIcon key={techName} />;
+    case "Oracle Cloud":
+      return <OracleIcon key={techName} />;
     default:
       return null;
   }

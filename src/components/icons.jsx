@@ -173,3 +173,14 @@ export function CloudflareIcon() {
     />
   );
 }
+
+export function OracleIcon() {
+  return (
+    <img
+      src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/oracle.svg"
+      alt="Oracle Cloud"
+      className="tech-icon"
+      style={{ filter: "brightness(0) saturate(100%) invert(16%) sepia(97%) saturate(5122%) hue-rotate(349deg) brightness(91%) contrast(110%)" }}
+    />
+  );
+}

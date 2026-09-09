@@ -54,32 +54,6 @@ export default function Experiencia() {
           ))}
         </div>
 
-        <div className="exp-block">
-          <h2>
-            <AnimatedText text={content.certificatesTitle} />
-          </h2>
-
-          <div className="certificados-grid">
-            {content.certificates.map((cert, index) => (
-              <Reveal className="exp-card certificado-card" key={index} delay={index * 0.05}>
-                <h3>
-                  <AnimatedText text={cert.title} />
-                </h3>
-                <p>
-                  <AnimatedText text={`${cert.institution} • ${cert.year} ${locale === "pt-BR" ? "Carga horária" : "Hours"}: ${cert.hours}`} />
-                </p>
-                <a
-                  href={cert.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="certificado-link"
-                >
-                  {content.certificateLink}
-                </a>
-              </Reveal>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );

@@ -51,6 +51,7 @@ export default function Navbar({ theme, onToggleTheme }) {
 
         <div className={`nav-links ${menuOpen ? "active" : ""}`}>
           <Link to="/#hero">{navContent.links.home}</Link>
+          <Link to="/#certificates">{navContent.links.certificates}</Link>
           <Link to="/#about">{navContent.links.about}</Link>
           <Link to="/#skills">{navContent.links.skills}</Link>
           <Link to="/#projects">{navContent.links.projects}</Link>

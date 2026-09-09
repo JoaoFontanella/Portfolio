@@ -5,6 +5,7 @@ export const portfolioContent = {
         home: "Início",
         about: "Sobre",
         skills: "Skills",
+        certificates: "Certificados",
         projects: "Projetos",
         contact: "Contato",
         experience: "Experiência",
@@ -24,11 +25,11 @@ export const portfolioContent = {
       menuLabel: "Abrir menu de navegação",
     },
     hero: {
-      eyebrow: "Portfólio / front-end",
+      eyebrow: "Portfólio / Desenvolvimento",
       title: "João Fontanella",
-      subtitle: "Desenvolvedor focado em aplicações web",
+      subtitle: "Desenvolvedor de software",
       description:
-        "Utilizando React como principal framework tenho experiência acadêmica criando sistemas com integração de APIs e bancos de dados relacionais como PostgreSQL e MySQL.",
+        "Experiência acadêmica desenvolvendo com React, integração de APIs e bancos de dados relacionais como PostgreSQL e MySQL.",
       primaryAction: "Ver projetos",
       secondaryAction: "Experiência",
     },
@@ -38,7 +39,8 @@ export const portfolioContent = {
       paragraphs: [
         "Sou estudante de Engenharia de Software na UNISATC e desenvolvedor em início de carreira. Tenho experiência com JavaScript, React, Node.js, HTML e CSS, além de trabalhar com APIs REST e integração com bancos de dados como PostgreSQL e MySQL.",
         "Ao longo dos meus projetos acadêmicos e pessoais, venho desenvolvendo aplicações completas com foco em boas práticas de código, interfaces responsivas e organização de arquitetura. Também possuo experiência com ferramentas como Git, GitHub, Docker e plataformas de deploy como Vercel, Railway e Render.",
-        "Atualmente busco minha primeira oportunidade profissional como desenvolvedor, onde eu possa evoluir tecnicamente, contribuir em projetos reais e crescer em um ambiente colaborativo.",
+        "Além do desenvolvimento das aplicações, possuo vivência prática com infraestrutura web. Tenho experiência na configuração e gerenciamento de servidores VPS na Oracle, administração de domínios pela Hostinger e gestão de apontamentos DNS utilizando a Cloudflare, criando ambientes estáveis para hospedar meus projetos e ferramentas de automação, como o n8n.",
+        "Atualmente busco minha primeira oportunidade profissional como desenvolvedor, onde eu possa evoluir tecnicamente, contribuir em projetos reais e crescer em um ambiente colaborativo."
       ],
     },
     skills: {
@@ -61,7 +63,7 @@ export const portfolioContent = {
           name: "Infraestrutura e Automações",
           desc: "Gerenciamento de VPS com Easypanel e Docker, além do desenvolvimento de automações no n8n integradas a APIs e agentes de IA, com domínio próprio.",
           fullDesc: "Infraestrutura self-hosted provisionada em uma VPS da Oracle Cloud, utilizando Easypanel e Docker para orquestração de contêineres. O gerenciamento de rede conta com domínio registrado na Hostinger e zonas de DNS configuradas via Cloudflare. A infraestrutura hospeda o n8n para fluxos de automação avançados, integrando a API do Gmail a Agentes de Inteligência Artificial (OpenAI) capazes de processar e categorizar dados de forma autônoma e com baixo custo operacional.",
-          tech: ["n8n", "Docker", "OpenAI", "Linux", "Hostinger", "Cloudflare"],
+          tech: ["n8n", "Docker", "OpenAI", "Linux", "Hostinger", "Cloudflare", "Oracle Cloud"],
           github: null,
           deploy: "https://n8n.fontanella.online/",
           deployLabel: "Minha N8N",
@@ -150,7 +152,9 @@ export const portfolioContent = {
             "Mais de 4 anos de experiência na área de suporte técnico, com atuação em montagem, manutenção e configuração de computadores e notebooks, atendimento remoto e presencial a clientes, diagnóstico e resolução de problemas em sistemas Windows, além de conhecimentos em redes e uso de ferramentas especializadas para análise, reparo e otimização de sistemas.",
         },
       ],
-      certificatesTitle: "📜 Certificados",
+      certificatesTitle: "Certificados",
+      certificatesEyebrow: "Destaque",
+      certificatesDescription: "Formações que comprovam minha base técnica e meu compromisso com o desenvolvimento profissional.",
       certificates: [
         {
           title: "Desenvolvedor de Software",
@@ -171,7 +175,7 @@ export const portfolioContent = {
     },
     footer: {
       brandDescription:
-        "Desenvolvedor front-end com foco em interfaces elegantes, experiências responsivas e projetos com boa arquitetura visual.",
+        "Desenvolvedor de software com foco em soluções bem estruturadas, experiências responsivas e projetos com boa arquitetura.",
       mapLabel: "Mapa",
       contactLabel: "Contato",
       emailLabel: "E-mail",
@@ -185,6 +189,7 @@ export const portfolioContent = {
         home: "Home",
         about: "About",
         skills: "Skills",
+        certificates: "Certificates",
         projects: "Projects",
         contact: "Contact",
         experience: "Experience",
@@ -204,11 +209,11 @@ export const portfolioContent = {
       menuLabel: "Open navigation menu",
     },
     hero: {
-      eyebrow: "Portfolio / front-end",
+      eyebrow: "Portfolio / Software development",
       title: "João Fontanella",
-      subtitle: "Developer focused on web applications",
+      subtitle: "Software developer",
       description:
-        "Using React as my main framework, I have academic experience building systems with API integrations and relational databases such as PostgreSQL and MySQL.",
+        "I have academic experience building systems with React, API integrations, and relational databases such as PostgreSQL and MySQL.",
       primaryAction: "View projects",
       secondaryAction: "Experience",
     },
@@ -241,7 +246,7 @@ export const portfolioContent = {
           name: "Infrastructure and AI Automations",
           desc: "VPS management with Easypanel and Docker, plus n8n automations integrated with APIs and AI agents on a custom domain.",
           fullDesc: "Self-hosted infrastructure provisioned on an Oracle Cloud VPS, using Easypanel and Docker for container orchestration. Network management includes a domain registered with Hostinger and DNS zones configured through Cloudflare. The infrastructure hosts n8n for advanced automation workflows, integrating the Gmail API with Artificial Intelligence agents (OpenAI) capable of processing and categorizing data autonomously at a low operational cost.",
-          tech: ["n8n", "Docker", "OpenAI", "Linux", "Hostinger", "Cloudflare"],
+          tech: ["n8n", "Docker", "OpenAI", "Linux", "Hostinger", "Cloudflare", "Oracle Cloud"],
           github: null,
           deploy: "https://n8n.fontanella.online/",
           deployLabel: "My n8n",
@@ -330,7 +335,9 @@ export const portfolioContent = {
             "More than 4 years of experience in technical support, working on assembly, maintenance, and configuration of computers and notebooks, remote and on-site customer support, diagnosis and resolution of Windows issues, plus knowledge of networking and specialized tools for system analysis, repair, and optimization.",
         },
       ],
-      certificatesTitle: "📜 Certificates",
+      certificatesTitle: "Certificates",
+      certificatesEyebrow: "highlight",
+      certificatesDescription: "Certifications that showcase my technical foundation and commitment to professional growth.",
       certificates: [
         {
           title: "Software Developer",
@@ -351,7 +358,7 @@ export const portfolioContent = {
     },
     footer: {
       brandDescription:
-        "Front-end developer focused on elegant interfaces, responsive experiences, and projects with strong visual architecture.",
+        "Software developer focused on well-structured solutions, responsive experiences, and projects with strong architecture.",
       mapLabel: "Map",
       contactLabel: "Contact",
       emailLabel: "Email",
