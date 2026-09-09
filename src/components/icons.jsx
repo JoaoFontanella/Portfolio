@@ -112,3 +112,64 @@ export function GitIcon() {
     />
   );
 }
+
+export function N8nIcon() {
+  return (
+    <img
+      src="https://cdn.simpleicons.org/n8n"
+      alt="n8n"
+      className="tech-icon"
+    />
+  );
+}
+
+export function DockerIcon() {
+  return (
+    <img
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+      alt="Docker"
+      className="tech-icon"
+    />
+  );
+}
+
+export function OpenAIIcon() {
+  return (
+    <img
+      src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/openai.svg"
+      alt="GPT"
+      className="tech-icon"
+      style={{ filter: "brightness(0) invert(1)" }}
+    />
+  );
+}
+
+export function LinuxIcon() {
+  return (
+    <img
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
+      alt="Linux"
+      className="tech-icon"
+    />
+  );
+}
+
+export function HostingerIcon() {
+  return (
+    <img
+      src="https://cdn.simpleicons.org/hostinger"
+      alt="Hostinger"
+      className="tech-icon"
+    />
+  );
+}
+
+export function CloudflareIcon() {
+  return (
+    <img
+      src="https://cdn.simpleicons.org/cloudflare"
+      alt="Cloudflare"
+      className="tech-icon"
+    />
+  );
+}

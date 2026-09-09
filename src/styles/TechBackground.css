@@ -36,7 +36,13 @@
   );
   opacity: 0;
   box-shadow: 0 0 20px var(--accent-soft), 0 0 32px color-mix(in srgb, var(--accent) 45%, transparent);
-  animation: tech-line-rise var(--line-duration) linear var(--line-delay) infinite;
+  animation-name: tech-line-rise;
+  animation-duration: var(--line-duration);
+  animation-timing-function: linear;
+  animation-delay: var(--line-delay);
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
+  will-change: transform, opacity;
 }
 
 @keyframes tech-line-rise {
@@ -73,8 +79,7 @@
   }
 
   .tech-background__line {
-    animation: none;
-    bottom: 10%;
-    opacity: calc(var(--line-opacity) * 0.7);
+    animation-duration: calc(var(--line-duration) * 1.5);
+    opacity: 0;
   }
 }

@@ -51,8 +51,8 @@ const skills = [
     icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg",
   },
   {
-    name: "Figma",
-    icon: "https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg",
+    name: "N8N",
+    icon: "https://raw.githubusercontent.com/syvixor/skills-icons/d5b505c32ef7da9a6e27653bad4165a01348d3b0/icons/n8n.svg",
   },
 ];
 
