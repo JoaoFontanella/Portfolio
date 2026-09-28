@@ -168,6 +168,7 @@
 }
 
 .project-buttons {
+  margin-top: auto;
   display: flex;
   gap: 10px;
   flex-wrap: wrap;

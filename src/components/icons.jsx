@@ -63,6 +63,26 @@ export function NodeIcon() {
   );
 }
 
+export function SupabaseIcon() {
+  return (
+    <img
+      src="https://cdn.simpleicons.org/supabase"
+      alt="Supabase"
+      className="tech-icon"
+    />
+  );
+}
+
+export function RenderIcon() {
+  return (
+    <img
+      src="https://cdn.simpleicons.org/render"
+      alt="Render"
+      className="tech-icon"
+    />
+  );
+}
+
 export function PostgreSQLIcon() {
   return (
     <img

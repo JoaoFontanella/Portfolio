@@ -8,6 +8,8 @@ import {
   VercelIcon,
   ReactIcon,
   NodeIcon,
+  SupabaseIcon,
+  RenderIcon,
   PostgreSQLIcon,
   PythonIcon,
   PHPIcon,
@@ -30,6 +32,10 @@ function renderTechIcon(techName) {
       return <ReactIcon key={techName} />;
     case "Node.js":
       return <NodeIcon key={techName} />;
+    case "Supabase":
+      return <SupabaseIcon key={techName} />;
+    case "Render":
+      return <RenderIcon key={techName} />;
     case "PostgreSQL":
       return <PostgreSQLIcon key={techName} />;
     case "Python":
