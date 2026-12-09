@@ -1,7 +1,7 @@
 .certificados-section {
   position: relative;
   overflow: hidden;
-  padding: 84px 8%;
+  padding: 92px 8%;
   background: transparent;
 }
 
@@ -12,18 +12,17 @@
 
 .certificados-intro {
   max-width: 650px;
-  margin-bottom: 32px;
+  margin-bottom: 34px;
 }
 
 .certificados-intro h2 {
   margin: 10px 0 12px;
   font-size: clamp(2rem, 4vw, 3.2rem);
-  letter-spacing: -0.05em;
+  letter-spacing: -0.06em;
 }
 
 .certificados-intro p {
   max-width: 580px;
-  margin: 0;
   color: var(--text-secondary);
   line-height: 1.7;
 }
@@ -37,40 +36,38 @@
 .certificado-card {
   position: relative;
   display: flex;
-  min-height: 220px;
+  min-height: 210px;
   flex-direction: column;
-  align-items: stretch;
-  justify-content: center;
+  justify-content: space-between;
   gap: 24px;
-  padding: 26px;
-  border: 1px solid var(--accent-border);
-  border-radius: 22px;
-  background: var(--card-gradient);
+  padding: 24px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--accent);
+  background: var(--surface-card);
   box-shadow: var(--shadow-lg);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease;
   text-align: left;
 }
 
 .certificado-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-soft);
+  transform: translateY(-3px);
+  border-color: var(--accent-border);
+  border-top-color: var(--signal);
 }
 
 .certificado-card__meta {
-  color: var(--accent);
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--text-muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.74rem;
 }
 
 .certificado-card h3 {
-  margin: 10px 0 8px;
+  margin: 12px 0 8px;
   font-size: 1.18rem;
 }
 
 .certificado-card p {
-  margin: 0;
   color: var(--text-secondary);
   font-size: 0.9rem;
 }
@@ -80,21 +77,16 @@
   width: 100%;
   box-sizing: border-box;
   align-items: center;
-  justify-content: flex-start;
-  gap: 12px;
   padding-top: 14px;
   border-top: 1px solid var(--border-color);
-  color: var(--text-primary);
-  font-weight: 700;
+  color: var(--accent-strong);
+  font-weight: 600;
   text-decoration: none;
 }
 
-@media (max-width: 700px) {
-  .certificados-section {
-    padding: 68px 5%;
-  }
+.certificado-link:hover { color: var(--text-primary); }
 
-  .certificados-grid {
-    grid-template-columns: 1fr;
-  }
+@media (max-width: 700px) {
+  .certificados-section { padding: 72px 5%; }
+  .certificados-grid { grid-template-columns: 1fr; }
 }

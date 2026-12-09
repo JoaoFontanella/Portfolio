@@ -1,60 +1,65 @@
-﻿.hero-section {
-  padding-top: 132px;
+.hero-section {
+  padding-top: 84px;
+  background: var(--hero-bg);
 }
 
 #hero {
   min-height: calc(100vh - 84px);
-  padding: 132px 8% 110px;
+  padding: 82px 8% 96px;
   display: flex;
   align-items: center;
-  background: var(--hero-bg);
+  box-sizing: border-box;
 }
 
 .hero-container {
-  max-width: 1180px;
+  width: min(1180px, 100%);
+  min-width: 0;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.75fr);
+  align-items: center;
+  gap: clamp(44px, 8vw, 120px);
 }
 
 .hero-text {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  width: 100%;
-  max-width: 780px;
+  align-items: flex-start;
+  gap: 20px;
 }
 
 .hero-text h1 {
-  font-family: "Sora", system-ui, sans-serif;
-  font-size: clamp(3rem, 8vw, 6rem);
-  font-weight: 700;
-  letter-spacing: -0.05em;
-  line-height: 0.95;
-  max-width: 11ch;
+  max-width: 9ch;
+  font-size: clamp(4.5rem, 10vw, 8.6rem);
+  font-weight: 600;
+  letter-spacing: -0.095em;
+  line-height: 0.84;
 }
 
 .hero-text h2 {
   max-width: 620px;
-  font-size: clamp(1.2rem, 2.4vw, 1.7rem);
+  color: var(--accent-strong);
+  font-size: clamp(1.05rem, 2vw, 1.4rem);
   font-weight: 500;
-  color: var(--text-primary);
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 .hero-text p {
-  max-width: 620px;
+  max-width: 530px;
   color: var(--text-secondary);
-  line-height: 1.75;
-  font-size: 1.02rem;
+  font-size: 1rem;
+  line-height: 1.8;
 }
+
+#h1-hero,
+#h2-hero,
+#p-hero { margin: 0; }
 
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 6px;
+  gap: 10px;
+  margin-top: 8px;
 }
 
 .btn-primary,
@@ -62,94 +67,227 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 170px;
-  min-height: 45px;
-  padding: 0 16px;
-  border-radius: 12px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
   box-sizing: border-box;
   font-weight: 600;
-  font-size: 0.95rem;
   text-decoration: none;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  background: var(--accent);
   color: var(--on-accent);
 }
 
 .btn-primary:hover,
-.btn-secondary:hover {
-  transform: translateY(-2px);
-}
+.btn-secondary:hover { transform: translateY(-2px); }
 
-.btn-primary:hover {
-  box-shadow: var(--accent-shadow);
-}
+.btn-primary:hover { box-shadow: var(--accent-shadow); background: var(--accent-hover); }
 
 .btn-secondary {
-  border: 1px solid var(--border-color);
+  border-color: var(--border-color-soft);
   background: var(--btn-secondary-bg);
   color: var(--text-primary);
 }
 
 .btn-secondary:hover {
   border-color: var(--accent-border);
-  background: var(--btn-secondary-hover);
+  background: var(--accent-soft);
 }
 
-#h1-hero,
-#h2-hero,
-#p-hero {
+.github-preview {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  min-width: 0;
+  margin-inline: auto;
+  box-sizing: border-box;
+  min-height: 348px;
+  padding: 24px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--hero-panel-border);
+  background-color: var(--hero-panel);
+  background-image:
+    linear-gradient(var(--hero-panel-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hero-panel-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--hero-panel-text);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.github-preview__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hero-panel-divider);
+  color: var(--hero-panel-muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.72rem;
+}
+
+.github-preview__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--hero-panel-text);
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.github-preview__brand svg {
+  width: 18px;
+  height: 18px;
+  color: var(--accent-strong);
+}
+
+.github-preview__kind { color: var(--hero-panel-muted); }
+
+.github-preview__content {
+  flex: 1;
+  display: grid;
+  align-content: start;
+  gap: 19px;
+  padding-top: 22px;
+}
+
+.github-preview__identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.github-preview__avatar {
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  border: 2px solid var(--hero-panel-avatar-border);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.github-preview__name { min-width: 0; }
+
+.github-preview__name h3 {
+  overflow-wrap: anywhere;
+  color: var(--hero-panel-text);
+  font-size: 1.16rem;
+  letter-spacing: -0.03em;
+}
+
+.github-preview__name span {
+  display: block;
+  margin-top: 4px;
+  color: var(--hero-panel-muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.74rem;
+}
+
+.github-preview__bio {
+  color: var(--hero-panel-muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.github-preview__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
   margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--hero-panel-divider);
+  border-bottom: 1px solid var(--hero-panel-divider);
+}
+
+.github-preview__stats div { min-width: 0; }
+
+.github-preview__stats dt {
+  color: var(--hero-panel-muted);
+  font-size: 0.68rem;
+  line-height: 1.3;
+}
+
+.github-preview__stats dd {
+  margin: 4px 0 0;
+  color: var(--hero-panel-text);
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+.github-preview__link,
+.github-preview__error-actions a,
+.github-preview__error-actions button {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid var(--hero-panel-border);
+  border-radius: var(--radius-control);
+  background: var(--hero-panel-action-bg);
+  color: var(--hero-panel-text);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.github-preview__link:hover,
+.github-preview__error-actions a:hover,
+.github-preview__error-actions button:hover {
+  border-color: var(--accent);
+  background: var(--hero-panel-action-hover);
+}
+
+.github-preview__link span { color: var(--accent-strong); }
+
+.github-preview__message {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 20px;
+  color: var(--hero-panel-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.github-preview__message--error { color: var(--hero-panel-text); }
+
+.github-preview__error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
 }
 
 @media (max-width: 900px) {
-  .hero-text {
-    text-align: center;
-    align-items: center;
-  }
-
-  .hero-buttons {
-    justify-content: center;
-  }
+  #hero { padding-top: 68px; }
+  .hero-container { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .github-preview { min-height: 330px; }
 }
 
 @media (max-width: 600px) {
-  .hero-section {
-    padding-top: 0;
-    min-height: 100vh;
-  }
-
-  #hero {
-    min-height: 100vh;
-    height: 100vh;
-    padding: 104px 5% 56px;
-    align-items: center;
-    box-sizing: border-box;
-  }
-
-  .hero-container {
-    width: 100%;
-    min-height: 100%;
-    display: flex;
-    align-items: center;
-  }
-
-  .hero-text {
-    width: 100%;
-    min-height: 100%;
-    justify-content: center;
-  }
-
-  .hero-buttons {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    width: 100%;
-    max-width: 220px;
-  }
+  .hero-section { padding-top: 72px; }
+  #hero { min-height: auto; padding: 64px 5% 78px; }
+  .hero-text h1 { font-size: clamp(4rem, 19vw, 6.5rem); }
+  .hero-buttons { width: 100%; }
+  .btn-primary, .btn-secondary { flex: 1; }
+  .github-preview { min-height: 310px; padding: 18px; }
+  .github-preview__content { gap: 16px; }
+  .github-preview__avatar { width: 64px; height: 64px; flex-basis: 64px; }
+  .github-preview__stats { gap: 6px; }
+  .github-preview__stats dt { font-size: 0.62rem; }
 }

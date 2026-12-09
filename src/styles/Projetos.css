@@ -1,147 +1,128 @@
-﻿.projects-section {
+.projects-section {
   background: var(--projects-bg);
 }
 
 .projects-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 18px;
-  max-width: 1060px;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 1180px;
   margin: 0 auto;
 }
 
 .project-card {
-  padding: 20px;
-  border-radius: 20px;
+  grid-column: span 4;
+  padding: 22px;
   text-align: left;
+  border-radius: var(--radius-card);
   border: 1px solid var(--border-color);
+  border-top: 3px solid var(--accent-border);
   background: var(--card-gradient);
   box-shadow: var(--shadow-lg);
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  gap: 14px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-3px);
   border-color: var(--accent-border);
-  box-shadow: var(--shadow-soft);
+  border-top-color: var(--signal);
 }
 
-.project-card__top {
-  display: grid;
-  gap: 14px;
-}
+.project-card__top { display: grid; gap: 14px; }
 
 .project-badges {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 
 .project-badge {
   display: inline-flex;
   align-items: center;
   width: fit-content;
-  padding: 6px 10px;
-  border-radius: 999px;
+  padding: 5px 8px;
+  border-radius: var(--radius-pill);
   border: 1px solid var(--border-color);
-  background: var(--surface-card);
   color: var(--text-secondary);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+  font-family: "DM Mono", monospace;
+  font-size: 0.68rem;
 }
 
-.project-badge--private {
-  border-color: var(--border-color-soft);
-  color: var(--text-secondary);
-}
-
-.project-badge--public {
-  border-color: var(--accent-border);
-  color: var(--accent-strong);
-}
-
+.project-badge--private,
+.project-badge--solo { color: var(--text-secondary); }
+.project-badge--public { border-color: var(--accent-border); color: var(--accent-strong); }
 .project-badge--team {
   border-color: color-mix(in srgb, var(--success) 52%, transparent);
   background: color-mix(in srgb, var(--success) 10%, var(--surface-card));
   color: var(--success);
 }
 
-.project-badge--solo {
-  border-color: var(--border-color-soft);
-  color: var(--text-secondary);
-}
-
 .project-card h3 {
-  font-size: 1.12rem;
-  letter-spacing: -0.02em;
+  font-size: 1.16rem;
+  letter-spacing: -0.03em;
 }
 
 .project-card p {
   color: var(--text-secondary);
-  line-height: 1.62;
+  line-height: 1.65;
   font-size: 0.94rem;
 }
 
 .project-info-button {
   align-self: flex-start;
-  width: 26px;
-  height: 26px;
+  width: 27px;
+  height: 27px;
   padding: 0;
-  border: 1px solid var(--accent-border);
   border-radius: 50%;
+  border: 1px solid var(--accent-border);
   background: var(--accent-soft);
   color: var(--accent-strong);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
-  transition: transform 0.25s ease, background 0.25s ease;
+  transition: background 0.2s ease;
 }
 
-.project-info-button:hover {
-  transform: scale(1.08);
-  background: var(--surface-card-hover);
-}
+.project-info-button:hover { background: var(--surface-card-hover); }
 
 .project-modal-backdrop {
   position: fixed;
-  z-index: 20;
+  z-index: 1100;
   inset: 0;
   display: grid;
   place-items: center;
   padding: 20px;
-  background: rgba(0, 0, 0, 0.68);
+  background: rgba(8, 21, 27, 0.72);
 }
 
 .project-modal {
   position: relative;
   width: min(560px, 100%);
   padding: 28px;
+  border-radius: var(--radius-card);
   border: 1px solid var(--accent-border);
-  border-radius: 18px;
   background: var(--surface-card);
   color: var(--text-primary);
   box-shadow: var(--shadow-lg);
 }
 
-.project-modal h3 {
-  margin: 0 32px 14px 0;
-}
-
-.project-modal p {
-  margin: 0;
-  color: var(--text-secondary);
-}
+.project-modal h3 { margin: 0 32px 14px 0; }
+.project-modal p { color: var(--text-secondary); line-height: 1.7; }
 
 .project-modal__close {
   position: absolute;
   top: 12px;
   right: 14px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
   border: 0;
-  background: transparent;
+  border-radius: 50%;
+  background: var(--surface-card-hover);
   color: var(--text-secondary);
   font-size: 1.6rem;
   line-height: 1;
@@ -160,17 +141,15 @@
   width: 26px;
   height: 26px;
   flex: 0 0 26px;
-  transition: transform 0.25s ease;
+  transition: transform 0.2s ease;
 }
 
-.tech-icon:hover {
-  transform: scale(1.08);
-}
+.tech-icon:hover { transform: translateY(-2px); }
 
 .project-buttons {
   margin-top: auto;
   display: flex;
-  gap: 10px;
+  gap: 9px;
   flex-wrap: wrap;
 }
 
@@ -179,38 +158,30 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 12px;
-  border-radius: 10px;
+  padding: 8px 11px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-color);
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.89rem;
-  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  font-size: 0.86rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .btn-code {
   background: var(--accent-soft);
-  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
   color: var(--text-primary);
 }
 
 .btn-deploy {
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  border-color: var(--accent);
+  background: var(--accent);
   color: var(--on-accent);
 }
 
 .btn-code:hover,
-.btn-deploy:hover {
-  transform: translateY(-2px);
-}
-
-.btn-code:hover {
-  background: color-mix(in srgb, var(--accent) 18%, transparent);
-  border-color: var(--accent-border);
-}
-
-.btn-deploy:hover {
-  box-shadow: var(--accent-shadow);
-}
+.btn-deploy:hover { border-color: var(--signal); }
+.btn-code:hover { background: var(--surface-card-hover); }
+.btn-deploy:hover { background: var(--accent-hover); }
 
 .github-icon,
 .button-icon {
@@ -218,23 +189,13 @@
   height: 15px;
 }
 
+@media (min-width: 601px) and (max-width: 980px) {
+  .project-card { grid-column: span 6; }
+}
+
 @media (max-width: 600px) {
-  .projects-list {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-
-  .project-card {
-    padding: 18px;
-  }
-
-  .project-buttons {
-    width: 100%;
-  }
-
-  .btn-code,
-  .btn-deploy {
-    flex: 1 1 auto;
-    justify-content: center;
-  }
+  .projects-list { grid-template-columns: 1fr; gap: 12px; }
+  .project-card { grid-column: span 1; padding: 18px; }
+  .project-buttons { width: 100%; }
+  .btn-code, .btn-deploy { flex: 1 1 auto; justify-content: center; }
 }

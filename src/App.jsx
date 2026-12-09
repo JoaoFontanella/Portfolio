@@ -6,10 +6,9 @@ import Navbar from "./components/Navbar";
 import Scroll from "./components/Scroll";
 import Experiencia from "./pages/Experiencia";
 import Footer from "./components/Footer";
-import TechBackground from "./components/TechBackground";
 import { LocaleProvider } from "./contexts/LocaleContext";
 
-const THEME_KEY = "portfolio-theme";
+const THEME_KEY = "portfolio-theme-v2";
 
 function AppShell() {
   const defaultTheme = useMemo(() => {
@@ -22,7 +21,7 @@ function AppShell() {
       return storedTheme;
     }
 
-    return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    return "dark";
   }, []);
 
   const [theme, setTheme] = useState(defaultTheme);
@@ -30,6 +29,10 @@ function AppShell() {
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
     document.documentElement.style.colorScheme = theme;
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) {
+      themeColor.setAttribute("content", theme === "dark" ? "#0c1426" : "#e8eeef");
+    }
     window.localStorage.setItem(THEME_KEY, theme);
   }, [theme]);
 
@@ -39,7 +42,6 @@ function AppShell() {
 
   return (
     <>
-      <TechBackground />
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
       <Scroll/>
       <main className="app-shell">

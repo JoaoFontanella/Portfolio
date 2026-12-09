@@ -19,6 +19,16 @@ export default function Navbar({ theme, onToggleTheme }) {
   return (
     <nav className={`site-nav ${menuOpen ? "site-nav--open" : ""}`}>
       <div className="site-nav__inner">
+        <div className={`nav-links ${menuOpen ? "active" : ""}`}>
+          <Link to="/#hero">{navContent.links.home}</Link>
+          <Link to="/#certificates">{navContent.links.certificates}</Link>
+          <Link to="/#about">{navContent.links.about}</Link>
+          <Link to="/#skills">{navContent.links.skills}</Link>
+          <Link to="/#projects">{navContent.links.projects}</Link>
+          <Link to="/#contact">{navContent.links.contact}</Link>
+          <Link to="/experiencia">{navContent.links.experience}</Link>
+        </div>
+
         <div className="site-nav__actions">
           <button
             type="button"
@@ -47,16 +57,6 @@ export default function Navbar({ theme, onToggleTheme }) {
           >
             {menuOpen ? <FiX /> : <FiMenu />}
           </button>
-        </div>
-
-        <div className={`nav-links ${menuOpen ? "active" : ""}`}>
-          <Link to="/#hero">{navContent.links.home}</Link>
-          <Link to="/#certificates">{navContent.links.certificates}</Link>
-          <Link to="/#about">{navContent.links.about}</Link>
-          <Link to="/#skills">{navContent.links.skills}</Link>
-          <Link to="/#projects">{navContent.links.projects}</Link>
-          <Link to="/#contact">{navContent.links.contact}</Link>
-          <Link to="/experiencia">{navContent.links.experience}</Link>
         </div>
       </div>
     </nav>

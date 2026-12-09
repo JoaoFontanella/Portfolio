@@ -1,4 +1,4 @@
-﻿.contact-section {
+.contact-section {
   background: var(--contact-bg);
 }
 
@@ -10,31 +10,31 @@
 .contact-actions {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 12px;
+  gap: 1px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-color);
+  background: var(--border-color);
+  overflow: hidden;
 }
 
 .social-btn {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 10px;
+  justify-content: flex-start;
+  gap: 12px;
   min-width: 0;
-  min-height: 56px;
+  min-height: 58px;
   padding: 0 18px;
-  border-radius: 14px;
-  border: 1px solid var(--border-color);
   background: var(--surface-card);
   color: var(--text-secondary);
   font-weight: 500;
   text-decoration: none;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+  transition: color 0.2s ease, background 0.2s ease;
 }
 
 .social-btn:hover {
-  border-color: var(--accent-border);
-  color: var(--text-primary);
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-soft);
+  background: var(--surface-card-hover);
+  color: var(--accent-strong);
 }
 
 .social-btn svg {
@@ -57,18 +57,9 @@
 }
 
 @media (max-width: 900px) {
-  .contact-actions {
-    grid-template-columns: 1fr;
-  }
-
-  .social-btn {
-    justify-content: flex-start;
-  }
+  .contact-actions { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 600px) {
-  .social-btn {
-    min-height: 52px;
-    padding: 0 16px;
-  }
+  .social-btn { min-height: 52px; padding: 0 16px; }
 }
