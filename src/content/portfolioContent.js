@@ -10,7 +10,6 @@ export const portfolioContent = {
         contact: "Contato",
         experience: "Experiência",
       },
-      themeLabel: "Tema",
       languageLabel: "Idioma",
       languageOptions: {
         ptBR: "PT-BR",
@@ -23,6 +22,7 @@ export const portfolioContent = {
         darkTitle: "Modo escuro",
       },
       menuLabel: "Abrir menu de navegação",
+      ariaLabel: "Navegação principal",
     },
     hero: {
       eyebrow: "Portfólio / Desenvolvimento",
@@ -122,6 +122,8 @@ export const portfolioContent = {
     contact: {
       eyebrow: "Contato",
       title: "Entre em contato",
+      description:
+        "Estou em busca da minha primeira oportunidade como desenvolvedor. O caminho mais rápido até mim é por e-mail ou WhatsApp.",
       email: "joaofontanella31@gmail.com",
       whatsapp: "+55 (48) 99806-8177",
       whatsappUrl: "https://wa.me/5548998068177",
@@ -130,26 +132,42 @@ export const portfolioContent = {
       eyebrow: "Trajetória",
       title: "Experiência",
       description:
-        "Formação, atuação técnica e certificados que sustentam a base do meu desenvolvimento profissional.",
-      educationTitle: "🎓 Formação",
-      educationItems: [
+        "Atuação técnica e formação que sustentam a base do meu desenvolvimento profissional.",
+      groups: [
         {
-          title: "Técnico em Informática integrado ao Ensino Médio",
-          description:
-            "Formação técnica concluída no CEDUP em 4 anos, integrada ao ensino médio, com foco em informática, suporte técnico, manutenção de computadores, lógica de programação e fundamentos de desenvolvimento de sistemas.",
+          id: "work",
+          title: "Atuação profissional",
+          items: [
+            {
+              org: "Única Computadores",
+              title: "Assistente Técnico",
+              meter: { done: 4, current: 0, total: 4, label: "4+ anos" },
+              description:
+                "Montagem, manutenção e configuração de computadores e notebooks, com atendimento remoto e presencial a clientes. Diagnóstico e resolução de problemas em sistemas Windows, redes e uso de ferramentas especializadas para análise, reparo e otimização de sistemas.",
+            },
+          ],
         },
         {
-          title: "Engenharia de Software",
-          description:
-            "Graduação em andamento na UniSATC, atualmente cursando a 6ª fase e no último ano da formação, desenvolvendo conhecimentos em desenvolvimento de software, banco de dados, arquitetura de sistemas, APIs e práticas modernas da engenharia de software.",
-        },
-      ],
-      workTitle: "💼 Experiência",
-      workItems: [
-        {
-          title: "Assistente Técnico",
-          description:
-            "Mais de 4 anos de experiência na área de suporte técnico, com atuação em montagem, manutenção e configuração de computadores e notebooks, atendimento remoto e presencial a clientes, diagnóstico e resolução de problemas em sistemas Windows, além de conhecimentos em redes e uso de ferramentas especializadas para análise, reparo e otimização de sistemas.",
+          id: "education",
+          title: "Formação",
+          items: [
+            {
+              org: "UniSATC",
+              title: "Engenharia de Software",
+              status: "Em andamento, último ano",
+              meter: { done: 5, current: 1, total: 8, label: "6ª de 8 fases" },
+              description:
+                "Graduação com foco em desenvolvimento de software, banco de dados, arquitetura de sistemas, APIs e práticas modernas de engenharia de software.",
+            },
+            {
+              org: "CEDUP",
+              title: "Técnico em Informática integrado ao Ensino Médio",
+              status: "Concluído",
+              meter: { done: 4, current: 0, total: 4, label: "4 anos" },
+              description:
+                "Formação técnica com foco em suporte técnico, manutenção de computadores, lógica de programação e fundamentos de desenvolvimento de sistemas.",
+            },
+          ],
         },
       ],
       certificatesTitle: "Certificados",
@@ -176,11 +194,12 @@ export const portfolioContent = {
     footer: {
       brandDescription:
         "Desenvolvedor de software com foco em soluções bem estruturadas, experiências responsivas e projetos com boa arquitetura.",
-      mapLabel: "Mapa",
+      mapLabel: "Navegação",
       contactLabel: "Contato",
       emailLabel: "E-mail",
       bottomRights: "© 2026 João Fontanella. Todos os direitos reservados.",
       bottomStack: "Feito com React, Vite e framer-motion.",
+      backToTop: "Voltar ao topo",
     },
   },
   "en-US": {
@@ -194,7 +213,6 @@ export const portfolioContent = {
         contact: "Contact",
         experience: "Experience",
       },
-      themeLabel: "Theme",
       languageLabel: "Language",
       languageOptions: {
         ptBR: "PT-BR",
@@ -207,6 +225,7 @@ export const portfolioContent = {
         darkTitle: "Dark mode",
       },
       menuLabel: "Open navigation menu",
+      ariaLabel: "Main navigation",
     },
     hero: {
       eyebrow: "Portfolio / Software development",
@@ -305,6 +324,8 @@ export const portfolioContent = {
     contact: {
       eyebrow: "Contact",
       title: "Get in touch",
+      description:
+        "I'm looking for my first opportunity as a developer. The fastest way to reach me is by email or WhatsApp.",
       email: "joaofontanella31@gmail.com",
       whatsapp: "+55 (48) 99806-8177",
       whatsappUrl: "https://wa.me/5548998068177",
@@ -313,26 +334,42 @@ export const portfolioContent = {
       eyebrow: "Background",
       title: "Experience",
       description:
-        "Education, technical work, and certificates that support the foundation of my professional growth.",
-      educationTitle: "🎓 Education",
-      educationItems: [
+        "Technical work and education that support the foundation of my professional growth.",
+      groups: [
         {
-          title: "Computer Technician integrated with High School",
-          description:
-            "Technical education completed at CEDUP over 4 years, integrated with high school, focused on computing, technical support, computer maintenance, programming logic, and software development fundamentals.",
+          id: "work",
+          title: "Work experience",
+          items: [
+            {
+              org: "Única Computadores",
+              title: "Technical Assistant",
+              meter: { done: 4, current: 0, total: 4, label: "4+ years" },
+              description:
+                "Assembly, maintenance, and configuration of computers and notebooks, with remote and on-site customer support. Diagnosis and resolution of Windows issues, networking, and specialized tools for system analysis, repair, and optimization.",
+            },
+          ],
         },
         {
-          title: "Software Engineering",
-          description:
-            "Undergraduate degree in progress at UniSATC, currently in the 6th semester and final year of the program, developing knowledge in software development, databases, system architecture, APIs, and modern software engineering practices.",
-        },
-      ],
-      workTitle: "💼 Work Experience",
-      workItems: [
-        {
-          title: "Technical Assistant",
-          description:
-            "More than 4 years of experience in technical support, working on assembly, maintenance, and configuration of computers and notebooks, remote and on-site customer support, diagnosis and resolution of Windows issues, plus knowledge of networking and specialized tools for system analysis, repair, and optimization.",
+          id: "education",
+          title: "Education",
+          items: [
+            {
+              org: "UniSATC",
+              title: "Software Engineering",
+              status: "In progress, final year",
+              meter: { done: 5, current: 1, total: 8, label: "6th of 8 semesters" },
+              description:
+                "Undergraduate degree focused on software development, databases, system architecture, APIs, and modern software engineering practices.",
+            },
+            {
+              org: "CEDUP",
+              title: "Computer Technician integrated with High School",
+              status: "Completed",
+              meter: { done: 4, current: 0, total: 4, label: "4 years" },
+              description:
+                "Technical program focused on technical support, computer maintenance, programming logic, and software development fundamentals.",
+            },
+          ],
         },
       ],
       certificatesTitle: "Certificates",
@@ -359,11 +396,12 @@ export const portfolioContent = {
     footer: {
       brandDescription:
         "Software developer focused on well-structured solutions, responsive experiences, and projects with strong architecture.",
-      mapLabel: "Map",
+      mapLabel: "Navigation",
       contactLabel: "Contact",
       emailLabel: "Email",
       bottomRights: "© 2026 João Fontanella. All rights reserved.",
       bottomStack: "Built with React, Vite, and framer-motion.",
+      backToTop: "Back to top",
     },
   },
 };

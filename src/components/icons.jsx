@@ -14,22 +14,6 @@ export function GitHubIcon() {
   );
 }
 
-export function DeployIcon() {
-  return (
-    <svg
-      className="button-icon"
-      viewBox="0 0 24 24"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <path
-        fill="currentColor"
-        d="M4.5 14.5c-.53 0-1.04.21-1.41.59l-1.5 1.5a1 1 0 0 0 1.42 1.41l1.5-1.5a2 2 0 0 1 1.41-.58h2.09l6.4 6.4a1 1 0 0 0 1.7-.65l.35-4.25 3.28-3.28a8.49 8.49 0 0 0 2.48-6.01V2a1 1 0 0 0-1-1h-6.13a8.49 8.49 0 0 0-6.01 2.49L5.8 6.77l-4.25.35a1 1 0 0 0-.65 1.7l6.4 6.4V14.5h-2.8Zm10.6-9.6A6.5 6.5 0 0 1 19.68 3h1.82v1.82a6.5 6.5 0 0 1-1.9 4.58l-3.03 3.03a1 1 0 0 0-.29.63l-.22 2.7-9.26-9.26 2.7-.22a1 1 0 0 0 .63-.29l3.03-3.03Zm2.4 2.1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm-13 13a1 1 0 0 1 0-1.41l2-2a1 1 0 0 1 1.41 1.41l-2 2A1 1 0 0 1 4.5 20Z"
-      />
-    </svg>
-  );
-}
-
 export function VercelIcon() {
   return (
     <svg

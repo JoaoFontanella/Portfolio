@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 import { FaGithub } from "react-icons/fa";
 import Reveal from "./Reveal";
 import { getLocaleContent } from "../content/portfolioContent";
-import { useLocale } from "../contexts/LocaleContext";
+import { useLocale } from "../contexts/localeContextValue";
 
 const GITHUB_PROFILE_URL = "https://github.com/JoaoFontanella";
 const GITHUB_PROFILE_API = "https://api.github.com/users/JoaoFontanella";

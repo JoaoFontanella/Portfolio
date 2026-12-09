@@ -1,9 +1,9 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 
 const AnimatedText = ({ text, className = "" }) => {
   return (
-    <motion.span
+    <Motion.span
       className={className}
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -12,7 +12,7 @@ const AnimatedText = ({ text, className = "" }) => {
       style={{ display: "inline-block", whiteSpace: "pre-wrap" }}
     >
       {text}
-    </motion.span>
+    </Motion.span>
   );
 };
 

@@ -1,9 +1,8 @@
 import React from "react";
 import "../styles/Skills.css";
 import SectionHeader from "./SectionHeader";
-import Reveal from "./Reveal";
 import { getLocaleContent } from "../content/portfolioContent";
-import { useLocale } from "../contexts/LocaleContext";
+import { useLocale } from "../contexts/localeContextValue";
 
 const skills = [
   {
@@ -23,7 +22,7 @@ const skills = [
     icon: "/icons/CSS.svg",
   },
   {
-    name: "NodeJS",
+    name: "Node.js",
     icon: "/icons/NodeJS-Dark.svg",
   },
   {
@@ -47,11 +46,11 @@ const skills = [
     icon: "/icons/Git.svg",
   },
   {
-    name: "Github",
+    name: "GitHub",
     icon: "/icons/Github-Dark.svg",
   },
   {
-    name: "N8N",
+    name: "n8n",
     icon: "https://raw.githubusercontent.com/syvixor/skills-icons/d5b505c32ef7da9a6e27653bad4165a01348d3b0/icons/n8n.svg",
   },
 ];
@@ -64,14 +63,14 @@ export default function Skills() {
     <section id="skills" className="skills-section">
       <div className="section-shell">
         <SectionHeader eyebrow={content.eyebrow} title={content.title} />
-        <div className="skills-grid">
-          {skills.map((skill, index) => (
-            <Reveal key={index} className="skill-card" delay={index * 0.03}>
-              <img src={skill.icon} alt={skill.name} />
+        <ul className="skills-grid">
+          {skills.map((skill) => (
+            <li key={skill.name} className="skill-card">
+              <img src={skill.icon} alt="" aria-hidden="true" loading="lazy" />
               <span>{skill.name}</span>
-            </Reveal>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

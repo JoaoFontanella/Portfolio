@@ -82,10 +82,7 @@
   color: var(--on-accent);
 }
 
-.btn-primary:hover,
-.btn-secondary:hover { transform: translateY(-2px); }
-
-.btn-primary:hover { box-shadow: var(--accent-shadow); background: var(--accent-hover); }
+.btn-primary:hover { background: var(--accent-hover); }
 
 .btn-secondary {
   border-color: var(--border-color-soft);
@@ -109,16 +106,11 @@
   padding: 24px;
   border-radius: var(--radius-card);
   border: 1px solid var(--hero-panel-border);
-  background-color: var(--hero-panel);
-  background-image:
-    linear-gradient(var(--hero-panel-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--hero-panel-grid) 1px, transparent 1px);
-  background-size: 24px 24px;
+  background: var(--hero-panel);
   color: var(--hero-panel-text);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  box-shadow: var(--shadow-lg);
 }
 
 .github-preview__header {
@@ -129,8 +121,7 @@
   padding-bottom: 16px;
   border-bottom: 1px solid var(--hero-panel-divider);
   color: var(--hero-panel-muted);
-  font-family: "DM Mono", monospace;
-  font-size: 0.72rem;
+  font-size: 0.82rem;
 }
 
 .github-preview__brand {
@@ -202,24 +193,38 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   margin: 0;
-  padding: 14px 0;
+  padding: 18px 0;
   border-top: 1px solid var(--hero-panel-divider);
   border-bottom: 1px solid var(--hero-panel-divider);
 }
 
 .github-preview__stats div { min-width: 0; }
 
+.github-preview__stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2px;
+}
+
+.github-preview__stats div + div {
+  padding-left: 14px;
+  border-left: 1px solid var(--hero-panel-divider);
+}
+
 .github-preview__stats dt {
   color: var(--hero-panel-muted);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   line-height: 1.3;
 }
 
 .github-preview__stats dd {
-  margin: 4px 0 0;
+  margin: 0;
   color: var(--hero-panel-text);
-  font-size: 1.12rem;
+  font-size: 2rem;
   font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
 }
 
 .github-preview__link,
@@ -289,5 +294,7 @@
   .github-preview__content { gap: 16px; }
   .github-preview__avatar { width: 64px; height: 64px; flex-basis: 64px; }
   .github-preview__stats { gap: 6px; }
-  .github-preview__stats dt { font-size: 0.62rem; }
+  .github-preview__stats dt { font-size: 0.72rem; }
+  .github-preview__stats dd { font-size: 1.6rem; }
+  .github-preview__stats div + div { padding-left: 10px; }
 }

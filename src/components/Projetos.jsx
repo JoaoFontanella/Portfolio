@@ -1,8 +1,6 @@
-import React, { useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import "../styles/Projetos.css";
-import AnimatedText from "./AnimatedText";
 import SectionHeader from "./SectionHeader";
-import Reveal from "./Reveal";
 import {
   GitHubIcon,
   VercelIcon,
@@ -24,7 +22,7 @@ import {
   OracleIcon,
 } from "./icons";
 import { getLocaleContent } from "../content/portfolioContent";
-import { useLocale } from "../contexts/LocaleContext";
+import { useLocale } from "../contexts/localeContextValue";
 
 function renderTechIcon(techName) {
   switch (techName) {
@@ -67,54 +65,101 @@ function renderTechIcon(techName) {
   }
 }
 
+function ProjectModal({ project, closeLabel, onClose }) {
+  const closeRef = useRef(null);
+
+  useEffect(() => {
+    const previousFocus = document.activeElement;
+    closeRef.current?.focus();
+
+    const handleKey = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+
+    document.addEventListener("keydown", handleKey);
+    return () => {
+      document.removeEventListener("keydown", handleKey);
+      previousFocus?.focus?.();
+    };
+  }, [onClose]);
+
+  return (
+    <div className="project-modal-backdrop" role="presentation" onClick={onClose}>
+      <div
+        className="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="project-modal-title"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <button
+          ref={closeRef}
+          type="button"
+          className="project-modal__close"
+          aria-label={closeLabel}
+          onClick={onClose}
+        >
+          ×
+        </button>
+        <h3 id="project-modal-title">{project.name}</h3>
+        <p>{project.fullDesc}</p>
+        <ul className="project-tech project-tech--modal" >
+          {project.tech.map((techName) => (
+            <li key={techName}>
+              <span aria-hidden="true">{renderTechIcon(techName)}</span>
+              {techName}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
 export default function Projetos() {
   const { locale } = useLocale();
   const content = getLocaleContent(locale).projects;
   const [selectedProject, setSelectedProject] = useState(null);
+  const techLabel = locale === "pt-BR" ? "Tecnologias" : "Technologies";
+  const closeModal = useCallback(() => setSelectedProject(null), []);
 
   return (
     <section id="projects" className="projects-section">
       <div className="section-shell">
         <SectionHeader eyebrow={content.eyebrow} title={content.title} />
 
-        <div className="projects-list">
-          {content.items.map((p, i) => (
-            <Reveal key={i} className="project-card" delay={i * 0.05}>
-              <div className="project-card__top">
-                <h3>
-                  <AnimatedText text={p.name} />
-                </h3>
-                <div className="project-badges">
-                  <span className={`project-badge ${p.repoPrivate ? "project-badge--private" : "project-badge--public"}`}>
-                    {p.category || (p.repoPrivate ? content.privateRepo : content.publicRepo)}
-                  </span>
-                  <span className={`project-badge ${p.team ? "project-badge--team" : "project-badge--solo"}`}>
-                    {p.team ? content.team : content.solo}
-                  </span>
-                </div>
+        <ul className="projects-list">
+          {content.items.map((p) => (
+            <li key={p.name} className="project-row">
+              <div className="project-row__meta">
+                <p className={p.team ? "project-row__team" : undefined}>{p.team ? content.team : content.solo}</p>
+                <p>{p.category || (p.repoPrivate ? content.privateRepo : content.publicRepo)}</p>
               </div>
 
-              <p>
-                <AnimatedText text={p.desc} />
-              </p>
-              {p.fullDesc && (
-                <button
-                  type="button"
-                  className="project-info-button"
-                  aria-label={`${content.moreInfo}: ${p.name}`}
-                  title={content.moreInfo}
-                  onClick={() => setSelectedProject(p)}
-                >
-                  ?
-                </button>
-              )}
-
-              <div className="tech-icons">
-                {p.tech && p.tech.map((t) => renderTechIcon(t))}
+              <div className="project-row__body">
+                <h3>{p.name}</h3>
+                <p>{p.desc}</p>
+                {p.fullDesc && (
+                  <button
+                    type="button"
+                    className="text-link project-row__more"
+                    onClick={() => setSelectedProject(p)}
+                  >
+                    {content.moreInfo}
+                  </button>
+                )}
+                <ul className="project-tech" aria-label={techLabel}>
+                  {p.tech.map((techName) => (
+                    <li key={techName}>
+                      <span aria-hidden="true">{renderTechIcon(techName)}</span>
+                      {techName}
+                    </li>
+                  ))}
+                </ul>
               </div>
 
               {(!p.repoPrivate || p.deploy) && (
-                <div className="project-buttons">
+                <div className="project-row__links">
                   {!p.repoPrivate && (
                     <a href={p.github} target="_blank" rel="noopener noreferrer" className="btn-code">
                       <GitHubIcon />
@@ -129,30 +174,16 @@ export default function Projetos() {
                   )}
                 </div>
               )}
-            </Reveal>
+            </li>
           ))}
-        </div>
+        </ul>
+
         {selectedProject && (
-          <div className="project-modal-backdrop" role="presentation" onClick={() => setSelectedProject(null)}>
-            <div
-              className="project-modal"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-modal-title"
-              onClick={(event) => event.stopPropagation()}
-            >
-              <button
-                type="button"
-                className="project-modal__close"
-                aria-label={content.close}
-                onClick={() => setSelectedProject(null)}
-              >
-                ×
-              </button>
-              <h3 id="project-modal-title">{selectedProject.name}</h3>
-              <p>{selectedProject.fullDesc}</p>
-            </div>
-          </div>
+          <ProjectModal
+            project={selectedProject}
+            closeLabel={content.close}
+            onClose={closeModal}
+          />
         )}
       </div>
     </section>
