@@ -31,7 +31,7 @@ function AppShell() {
     document.documentElement.style.colorScheme = theme;
     const themeColor = document.querySelector('meta[name="theme-color"]');
     if (themeColor) {
-      themeColor.setAttribute("content", theme === "dark" ? "#0c1426" : "#e8eeef");
+      themeColor.setAttribute("content", theme === "dark" ? "#111416" : "#e8eeef");
     }
     window.localStorage.setItem(THEME_KEY, theme);
   }, [theme]);
