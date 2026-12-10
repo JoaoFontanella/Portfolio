@@ -154,8 +154,8 @@ export const portfolioContent = {
             {
               org: "UniSATC",
               title: "Engenharia de Software",
-              status: "Em andamento, último ano",
-              meter: { done: 5, current: 1, total: 8, label: "6ª de 8 fases" },
+              status: "Em andamento, última fase",
+              meter: { done: 7, current: 1, total: 8, label: "8ª de 8 fases" },
               description:
                 "Graduação com foco em desenvolvimento de software, banco de dados, arquitetura de sistemas, APIs e práticas modernas de engenharia de software.",
             },
@@ -355,8 +355,8 @@ export const portfolioContent = {
             {
               org: "UniSATC",
               title: "Software Engineering",
-              status: "In progress, final year",
-              meter: { done: 5, current: 1, total: 8, label: "6th of 8 semesters" },
+              status: "In progress, final semester",
+              meter: { done: 7, current: 1, total: 8, label: "8th of 8 semesters" },
               description:
                 "Undergraduate degree focused on software development, databases, system architecture, APIs, and modern software engineering practices.",
             },
