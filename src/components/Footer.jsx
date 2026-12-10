@@ -69,7 +69,6 @@ export default function Footer() {
 
       <div className="site-footer__bottom">
         <span>{footer.bottomRights}</span>
-        <span>{footer.bottomStack}</span>
         <button type="button" className="text-link site-footer__top" onClick={scrollToTop}>
           {footer.backToTop}
         </button>
