@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>JF</title>
+  <rect width="64" height="64" rx="14" fill="#111416"/>
+  <g fill="none" stroke="#5fb8c6" stroke-width="7" stroke-linecap="square">
+    <path d="M25 15.5V37.5a9 9 0 0 1-9 9h-1.5"/>
+    <path d="M37.5 48.5V15.5h12M37.5 31h9.5"/>
+  </g>
+</svg>
