@@ -139,6 +139,13 @@ export const portfolioContent = {
           title: "Atuação profissional",
           items: [
             {
+              org: "CodeForm",
+              title: "Estagiário de TI e Desenvolvimento",
+              status: "Atual",
+              description:
+                "A CodeForm é uma startup que nasceu dentro de uma empresa. Atuo no desenvolvimento do software próprio da CodeForm, hoje usado por essa empresa e com planos de expansão conforme o produto amadurece. Também presto serviços de TI no dia a dia da empresa, em uma equipe de três pessoas.",
+            },
+            {
               org: "Única Computadores",
               title: "Assistente Técnico",
               meter: { done: 4, current: 0, total: 4, label: "4+ anos" },
@@ -187,6 +194,20 @@ export const portfolioContent = {
           hours: "400h",
           year: "2025",
           link: "https://drive.google.com/file/d/1s0IwtsY5BD2wc_ZjMcjfslZ8CJq-p0Hd/view?usp=sharing",
+        },
+        {
+          title: "Arquiteto de Software",
+          institution: "Unisatc",
+          hours: "420h",
+          year: "2026",
+          link: "https://drive.google.com/file/d/1VRxNY8llxkccCWB8K82dQx12pdlDeNCS/view?usp=sharing",
+        },
+        {
+          title: "Arquiteto de Testes de Software",
+          institution: "Unisatc",
+          hours: "360h",
+          year: "2026",
+          link: "https://drive.google.com/file/d/1N0JFNA1XwOMHoxavYV2aJ9x_TCwlLhMh/view?usp=sharing",
         },
       ],
       certificateLink: "Ver certificado",
@@ -340,6 +361,13 @@ export const portfolioContent = {
           title: "Work experience",
           items: [
             {
+              org: "CodeForm",
+              title: "IT and Development Intern",
+              status: "Current",
+              description:
+                "CodeForm is a startup that was born inside an established company. I work on the development of CodeForm's own software, currently used by that company, with plans to expand as the product matures. I also provide day-to-day IT services there as part of a three-person team.",
+            },
+            {
               org: "Única Computadores",
               title: "Technical Assistant",
               meter: { done: 4, current: 0, total: 4, label: "4+ years" },
@@ -388,6 +416,20 @@ export const portfolioContent = {
           hours: "400h",
           year: "2025",
           link: "https://drive.google.com/file/d/1s0IwtsY5BD2wc_ZjMcjfslZ8CJq-p0Hd/view?usp=sharing",
+        },
+        {
+          title: "Software Architect",
+          institution: "Unisatc",
+          hours: "420h",
+          year: "2026",
+          link: "https://drive.google.com/file/d/1VRxNY8llxkccCWB8K82dQx12pdlDeNCS/view?usp=sharing",
+        },
+        {
+          title: "Software Test Architect",
+          institution: "Unisatc",
+          hours: "360h",
+          year: "2026",
+          link: "https://drive.google.com/file/d/1N0JFNA1XwOMHoxavYV2aJ9x_TCwlLhMh/view?usp=sharing",
         },
       ],
       certificateLink: "View certificate",

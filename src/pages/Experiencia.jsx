@@ -71,7 +71,7 @@ export default function Experiencia() {
                   <div className="exp-entry__meta">
                     <p className="exp-entry__org">{item.org}</p>
                     {item.status && <p className="exp-entry__status">{item.status}</p>}
-                    <DurationMeter meter={item.meter} />
+                    {item.meter && <DurationMeter meter={item.meter} />}
                   </div>
 
                   <div className="exp-entry__body">
